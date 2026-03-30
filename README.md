@@ -1,4 +1,4 @@
-# ML-203 — Challenge des Finances 26 (QRT Challenge Data ENS #167)
+# ML-203 — Group Project ML For Finance (QRT Challenge Data ENS #167)
 
 ## Membres du groupe
 
